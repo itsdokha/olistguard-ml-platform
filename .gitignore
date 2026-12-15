@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.dvc/cache/
+.dvc/tmp/
+.dvc-storage/
+data/
+feature_store/data/
+feature_store/.feast/
+mlruns/
+*.db

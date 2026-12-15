@@ -1,0 +1,14 @@
+stages:
+  preprocess:
+    cmd: python ../scripts/prepare_data.py --params params.yaml --output-dir ../data --feature-dir ../feature_store/data
+    deps:
+      - ../scripts/prepare_data.py
+    params:
+      - data.random_seed
+      - data.n_rows
+      - data.n_customers
+      - data.snapshot_date
+    outs:
+      - ../data/train_fraud.parquet
+      - ../data/test_fraud.parquet
+      - ../feature_store/data/customer_features.parquet
